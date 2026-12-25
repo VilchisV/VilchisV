@@ -94,7 +94,7 @@
 
 <div align="center">
 
-[![Racha](https://streak-stats.demolab.com?user=VilchisV&theme=dracula&background=1E2B3C&border=B2E0FF&stroke=000439&ring=95CCFF&fire=95CCFF&currStreakNum=95CCFF&sideNums=95CCFF&currStreakLabel=95CCFF&sideLabels=95CCFF&dates=FFFFFF&locale=es)](https://git.io/streak-stats)
+[![Racha](./profile/streak.svg)](https://git.io/streak-stats)
 
 </div>
 
