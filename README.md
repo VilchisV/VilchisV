@@ -80,7 +80,6 @@
 <div align="center">
 
 ![Estadísticas de GitHub](./profile/stats.svg)
-
 </div>
 
 ### 💳 Resumen del perfil
@@ -108,7 +107,6 @@
 <div align="center">
 
 ![Lenguajes](./profile/top-langs.svg)
-
 </div>
 ---
 
