@@ -79,11 +79,11 @@
 
 <div align="center">
 
-![Estadísticas de GitHub](https://github-stats-extended.vercel.app/api?username=VilchisV&theme=algolia&show_icons=true&bg_color=1e2b3c&border_color=B2E0FF&icon_color=95ccff&border_radius=20&include_all_commits=true&rank_icon=default&locale=es)
+![Estadísticas de GitHub](./profile/stats.svg)
 
 </div>
- 
- ### 💳 Resumen del perfil
+
+### 💳 Resumen del perfil
 
 <div align="center">
 
@@ -100,14 +100,14 @@
 </div>
 
 ### 📈 Gráfico de actividad
-[![Actividad](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=VilchisV&theme=react-dark)](https://github.com/VilchisV)
 
+[![Actividad](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=VilchisV&theme=react-dark)](https://github.com/VilchisV)
 
 ### 📊 Lenguajes más usados
 
 <div align="center">
 
-![Lenguajes](https://github-stats-extended.vercel.app/api/top-langs?username=VilchisV&layout=compact&theme=radical&locale=es)
+![Lenguajes](./profile/top-langs.svg)
 
 </div>
 ---
