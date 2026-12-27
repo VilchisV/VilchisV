@@ -1,7 +1,7 @@
 name: Actualizar estadísticas
 on:
   schedule:
-    - cron: "0 */6 * * *"   # cada 6 horas
+        - cron: "17 */6 * * *"
   workflow_dispatch:         # botón para ejecutarlo a mano
 
 permissions:
